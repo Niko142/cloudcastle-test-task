@@ -9,7 +9,7 @@
 
 ## Демо
 
-[Github Pages]()
+[Github Pages](https://niko142.github.io/cloudcastle-test-task/)
 
 ## Установка и запуск
 
