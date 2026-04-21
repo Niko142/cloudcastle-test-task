@@ -34,6 +34,16 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: Inter;
+  src:
+    url("./assets/fonts/Inter-Bold.woff2") format("woff2"),
+    url("./assets/fonts/Inter-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /*
 //-----------------------------------------
 // Scaffolding
@@ -144,6 +154,7 @@ p b {
 
 .title {
   font-size: 18px;
+  font-weight: 500;
 }
 
 .check {
@@ -186,6 +197,62 @@ p b {
   width: 50%;
   font-size: 17px;
   text-align: right;
+}
+
+.summary {
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 184px;
+  padding: 14px 13px 7px;
+  border: 2px solid #be955b;
+  background: no-repeat url("./assets/images/summary-mobile.jpg") center / cover;
+}
+
+.summary_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  align-items: baseline;
+}
+
+.summary_title {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 8px;
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.summary_count {
+  font-size: 17px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 7px;
+  border-radius: 8px;
+}
+
+.summary_actions {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.decorate_triangle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 0px;
+  height: 0px;
+  border-top: 32px solid #be955b;
+  border-left: 32px solid transparent;
 }
 
 @media (min-width: 768px) {
@@ -251,6 +318,32 @@ p b {
   .check {
     top: 9px;
     right: 9px;
+  }
+
+  .summary {
+    height: 200px;
+    padding: 15px 20px 9px 16px;
+    border-width: 3px;
+    background-image: url("./assets/images/summary-tablet.jpg");
+  }
+
+  .summary_title {
+    font-size: 21px;
+  }
+
+  .summary_count {
+    font-size: 18px;
+  }
+
+  .summary_actions {
+    & svg {
+      width: 24px !important;
+      height: 24px !important;
+    }
+  }
+
+  .decorate_triangle {
+    border-width: 36px;
   }
 }
 
@@ -327,6 +420,32 @@ p b {
     width: 24px;
     height: 15px;
   }
+
+  .summary {
+    height: 259px;
+    padding: 20px 23px 18px;
+    border-width: 4px;
+    background-image: url("./assets/images/summary-laptop.jpg");
+  }
+
+  .summary_title {
+    font-size: 32px;
+  }
+
+  .summary_count {
+    font-size: 20px;
+  }
+
+  .decorate_triangle {
+    border-width: 45px;
+  }
+
+  .summary_actions {
+    & svg {
+      width: 32px !important;
+      height: 32px !important;
+    }
+  }
 }
 
 @media (min-width: 1920px) {
@@ -386,5 +505,29 @@ p b {
 
   .params_type {
     font-size: 24px;
+  }
+
+  .summary {
+    padding: 19px 23px 15px;
+    background-image: url("./assets/images/summary-desktop.jpg");
+  }
+
+  .summary_title {
+    font-size: 36px;
+  }
+
+  .summary_count {
+    font-size: 24px;
+  }
+
+  .summary_actions {
+    & svg {
+      width: 37px !important;
+      height: 37px !important;
+    }
+  }
+
+  .decorate_triangle {
+    border-width: 48px;
   }
 }
